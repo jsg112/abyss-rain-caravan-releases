@@ -1,5 +1,17 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.51.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.51.0)
+
+기본 이동 속도가 245에서 275로 올랐고, 작은 드래그로 최고 속도에 도달합니다. 숏소드의 몸통 움직임과 검 궤적, 적의 보폭과 피격 반동을 다듬었습니다. 전투 화면의 배속 버튼을 누르면 전투를 멈추고 상점을 엽니다.
+
+광고 한 번으로 해당 상로에서 2배속을 쓸 수 있습니다. 은화로 응급 붕대(18), 자석 부적(12), 칼날 기름(24)을 구입할 수 있습니다. 붕대는 체력 32를 회복하고, 부적은 경험치를 모으며, 기름은 45초 동안 공격력을 20% 높입니다.
+
+영구 상품은 광고 제거(보상 즉시 수령·상시 2배속)와 3배속 이용권으로 나뉩니다. Google Play에 실제 판매 상품이 등록될 때까지 결제 버튼은 대기 상태입니다. iPhone은 웹판입니다.
+
+[전투 모션 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.51.0/combat-motion.mp4) · [상점 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.51.0/market.png) · [검증 결과](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.51.0/playtest.txt)
+
+## 이전 버전 0.50.0
+
 [Android ARM64 APK 바로 받기](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.50.0/Abyss-Rain-arm64.apk) · [아이폰 Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.50.0)
 
 첫 원코인 완주의 시간과 격파·장비·강화 횟수가 상행 수첩에 남습니다. 이전 버전의 원코인 엔딩 저장도 이어받으며, 이후 파밍과 새 원정을 시작해도 기록을 읽을 수 있습니다.
