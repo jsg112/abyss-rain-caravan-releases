@@ -1,6 +1,10 @@
 # 심연 외전 · 레인의 상행
 
-[최신 안드로이드 ARM64 APK · 0.27.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.27.0/Abyss-Rain-arm64.apk)
+[최신 Android APK · 0.28.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.28.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.28.0) · [변경 사항과 플레이 검증](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.28.0)
+
+## 이전 버전 0.27.0
+
+[안드로이드 ARM64 APK · 0.27.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.27.0/Abyss-Rain-arm64.apk)
 
 [아이폰 사파리에서 바로 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.27.0)
 
