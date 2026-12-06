@@ -1,5 +1,15 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.52.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.52.0)
+
+전투 중 레인의 발밑에서 체력을 보고, 상단에 체력 수치와 위험 경고를 함께 확인할 수 있습니다. 파란 경험치 막대는 화면의 가로 폭을 활용하고 현재 레벨과 다음 레벨까지의 진행치를 표시합니다. 보스의 체력은 임무 아래에 별도로 표시합니다.
+
+참고한 실제 화면은 [뱀파이어 서바이버즈](https://store.steampowered.com/app/1794680/Vampire_Survivors/), [탕탕특공대](https://apps.apple.com/kr/app/id1528941310), [브로타토](https://store.steampowered.com/app/1942280/Brotato/)의 공식 스토어 이미지입니다.
+
+[같은 전투의 변경 전후 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.52.0/hud-comparison.png) · [낮은 체력에서의 보스전](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.52.0/boss-hud.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.52.0/playtest.txt)
+
+## 이전 버전 0.51.0
+
 [Android ARM64 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.51.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.51.0)
 
 기본 이동 속도가 245에서 275로 올랐고, 작은 드래그로 최고 속도에 도달합니다. 숏소드의 몸통 움직임과 검 궤적, 적의 보폭과 피격 반동을 다듬었습니다. 전투 화면의 배속 버튼을 누르면 전투를 멈추고 상점을 엽니다.
