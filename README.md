@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.53.0)
+
+레인의 원본 모델로 숏소드 베기를 여덟 방향으로 제작했습니다. 상로의 숲길, 여울과 성문에 서로 다른 배경을 적용했고 야전 성장에서는 장비 그림과 다음 단계 효과를 함께 볼 수 있습니다.
+
+[전투 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/combat.mp4) · [같은 장면 변경 전후](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/field-comparison.png) · [네 개 장의 전장](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/roads.jpg) · [야전 성장 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/field-draft.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/playtest.txt)
+
+## 이전 버전 0.52.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.52.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.52.0)
 
 전투 중 레인의 발밑에서 체력을 보고, 상단에 체력 수치와 위험 경고를 함께 확인할 수 있습니다. 파란 경험치 막대는 화면의 가로 폭을 활용하고 현재 레벨과 다음 레벨까지의 진행치를 표시합니다. 보스의 체력은 임무 아래에 별도로 표시합니다.
