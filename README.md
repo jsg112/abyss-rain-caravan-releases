@@ -1,6 +1,14 @@
 # 심연 외전 · 레인의 상행
 
-[최신 Android APK · 0.28.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.28.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.28.0) · [변경 사항과 플레이 검증](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.28.0)
+[최신 Android ARM64 APK · 0.30.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.30.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.30.0) · [플레이 기록과 엔딩 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.30.0)
+
+야영지의 **장기 원정 · 레인의 상행**에서 10장 60구간을 한 목숨으로 진행합니다. 전리품 장비를 골라 착용하고 원정 중 강화할 수 있습니다. 자동 저장으로 다음에 이어서 플레이할 수 있습니다.
+
+배포 APK의 게임 데이터에 터치 입력을 자동으로 보내 게임 시간을 가속해 검증했습니다. 새 저장에서 시작해 5시간에 종료하고 이어서 10시간 4분 6초에 엔딩에 도달했습니다. 사망·부활 0회, 장비 획득 310개, 강화 30회입니다.
+
+## 이전 버전 0.28.0
+
+[Android APK · 0.28.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.28.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.28.0) · [변경 사항과 플레이 검증](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.28.0)
 
 ## 이전 버전 0.27.0
 
