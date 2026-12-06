@@ -1,5 +1,15 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.41.0)
+
+첫 화면에서 바퀴 밑을 살피면 전투로 이어집니다. 처음 발견한 굴레 곁에서 속공 숏소드를 회수하고, 귀환 뒤에는 이번 전리품만 펼쳐 교체 전후 옵션을 비교할 수 있습니다. 상행 지도에서 노릴 장비 계열을 확인할 수 있고 수첩에는 지나온 대화와 물건이 남습니다.
+
+배포본으로 첫 상행을 실제 속도로 플레이해 검을 교체한 후 저장까지 확인했습니다. 별도의 자동 입력 가속 원정에서는 전투 시간 5시간에 프로그램을 종료하고 이어서 10시간 3분 35초에 무사망 엔딩을 확인했습니다. Android 테스트 광고와 iPhone Safari 웹 배포를 사용합니다.
+
+[첫 장면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/intro.png) · [첫 단서](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/clue.png) · [전리품 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/haul.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/playthrough.txt)
+
+## 이전 버전 0.40.0
+
 [Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.40.0)
 
 시즌 1 공개 후보. 카시안의 상단에 합류한 열다섯 레인의 이야기를 10장 60구간으로 진행합니다. 첫 결전은 3분에 열립니다. 과거 상로를 돌아 장비와 은화를 모으고 새로 익힌 특화로 다음 구간에 도전할 수 있습니다.
