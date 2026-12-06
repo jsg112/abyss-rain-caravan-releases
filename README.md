@@ -1,6 +1,14 @@
 # 심연 외전 · 레인의 상행
 
-[최신 Android ARM64 APK · 0.30.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.30.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.30.0) · [플레이 기록과 엔딩 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.30.0)
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.31.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.31.0)
+
+원정 준비 화면에 장소 삽화와 장별 여섯 구간의 진척을 표시합니다. 시계·체력·경험치와 지휘관 체력계를 분리했고, 돌진의 실제 위험 폭 및 화면 밖 목표 방향을 표시합니다. 경험석의 면과 전리품 광륜, 숏소드 궤적을 다듬었습니다. 성장 선택에는 장비 그림을, 일시정지에는 이번 원정의 획득·강화 기록을 추가했습니다.
+
+[보스전 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.31.0/battle.png) · [출정 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.31.0/camp.png) · [원코인 엔딩 검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.31.0/playthrough.txt)
+
+## 이전 버전 0.30.0
+
+[Android ARM64 APK · 0.30.0](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.30.0/Abyss-Rain-arm64.apk) · [iPhone Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.30.0) · [플레이 기록과 엔딩 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/tag/v0.30.0)
 
 야영지의 **장기 원정 · 레인의 상행**에서 10장 60구간을 한 목숨으로 진행합니다. 전리품 장비를 골라 착용하고 원정 중 강화할 수 있습니다. 자동 저장으로 다음에 이어서 플레이할 수 있습니다.
 
