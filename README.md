@@ -1,5 +1,21 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 바로 받기](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/Abyss-Rain-arm64.apk) · [아이폰 Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.49.0)
+
+열다섯 레인의 첫 상행에서 끊어진 굴레를 찾고, 첫 귀환부터 주운 숏소드의 한 타 피해와 공격 간격을 비교할 수 있습니다. 다음 길에서 패배하면 원하는 무기가 나오는 이전 길로 돌아가 파밍하고 막힌 길로 복귀할 수 있습니다. 장을 마칠 때마다 레인이 수첩에 남긴 메모가 열립니다. 상행길의 가죽 마찰음, 나루의 물살, 봉화의 잔불, 석실의 울림, 능선의 바람이 장소에 따라 바뀝니다. 환경음은 설정에서 끌 수 있습니다.
+
+장비를 다른 칸에 착용할 때 빠지는 자동 공격과 공격력·방어·이동 속도 변화를 미리 확인할 수 있습니다. 상행 은화와 단기 출정 재화도 구분했습니다.
+
+지휘관을 먼저 쓰러뜨리면 남은 길표와 방어 시간을 안내합니다. 방어 원의 크기가 실제 판정과 같아졌고 마지막 지휘관 전사 후에는 일반 증원이 멈춥니다.
+
+열 명의 장 보스가 고유한 외형으로 등장합니다. 금빛 호가 보이는 정면은 방비가 강하고 측면은 열려 있습니다. 방비를 부수면 잠시 큰 피해를 줄 수 있고, 체력이 절반으로 떨어지면 보스는 자신의 고유 반격을 준비합니다. 진화는 재료 패시브 칸을 돌려주고 그동안 쌓은 효과도 이어받습니다. 앱을 다시 열면 현재 장소와 원정 시간을 확인한 뒤 바로 이어갈 수 있습니다.
+
+배포용 데이터에서 무부활 60개 상로 완주, 정상 속도 첫 상행, 장비 교체 및 저장, 패배 뒤 파밍과 복귀를 확인했습니다. Android 가상 기기에서 이전 버전 저장을 보존한 채 업그레이드했고 모바일 WebKit에서는 첫 화면 터치로 실제 저장 파일이 생기는 것까지 확인했습니다. 보상형 광고는 테스트 모드이며 iPhone은 웹판입니다.
+
+[첫 장면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/intro.png) · [전리품 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/haul.png) · [보스 전투](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/commander.png) · [귀환 임무](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/return.png) · [착용 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/equip.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.49.0/playthrough.txt)
+
+## 이전 버전 0.48.0
+
 [Android ARM64 APK 바로 받기](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.48.0/Abyss-Rain-arm64.apk) · [아이폰 Safari에서 플레이](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.48.0)
 
 열다섯 레인의 첫 상행에서 끊어진 굴레를 찾고, 첫 귀환부터 주운 숏소드의 한 타 피해와 공격 간격을 비교할 수 있습니다. 다음 길에서 패배하면 원하는 무기가 나오는 이전 길로 돌아가 파밍하고 막힌 길로 복귀할 수 있습니다. 장을 마칠 때마다 레인이 수첩에 남긴 메모가 열립니다. 상행길의 가죽 마찰음, 나루의 물살, 봉화의 잔불, 석실의 울림, 능선의 바람이 장소에 따라 바뀝니다. 환경음은 설정에서 끌 수 있습니다.
