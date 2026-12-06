@@ -1,5 +1,17 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.40.0)
+
+시즌 1 공개 후보. 카시안의 상단에 합류한 열다섯 레인의 이야기를 10장 60구간으로 진행합니다. 첫 결전은 3분에 열립니다. 과거 상로를 돌아 장비와 은화를 모으고 새로 익힌 특화로 다음 구간에 도전할 수 있습니다.
+
+같은 1레벨 에픽도 옵션에 따라 별도 장비입니다. 개별 제련과 무기 계열에 적용되는 영구 특화를 따로 관리합니다. 한 판에는 기술 5칸과 패시브 5칸이 있고, 짝을 6단까지 올려 진화하면 패시브 한 칸이 돌아옵니다. 특화 초기화 환급률은 90%입니다. 한국 날짜 기준 하루 한 번 광고 시청으로 수수료가 면제됩니다.
+
+배포 APK 데이터로 새 저장에서 시작해 터치 자동 입력과 게임 시간 가속으로 60구간을 완주했습니다. 5시간에 프로그램을 닫고 다시 시작해 10시간 3분 40초에 무사망·무부활로 엔딩에 도달했습니다. Android 13 가상 기기에서 직접 설치·출정·이동을, WebKit에서 iPhone 크기의 웹 로딩과 터치를 확인했습니다. 실물 기기의 장시간 안정성과 운영 광고 지급은 미검증입니다. Android는 테스트 광고, 웹은 자체 홍보를 사용합니다.
+
+[첫 장면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/intro.png) · [가상 Android 전투](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/battle.png) · [장비 옵션](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/gear.png) · [특화](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/training.png) · [엔딩](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/ending.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.40.0/playthrough.txt)
+
+## 이전 버전 0.31.0
+
 [Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.31.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.31.0)
 
 원정 준비 화면에 장소 삽화와 장별 여섯 구간의 진척을 표시합니다. 시계·체력·경험치와 지휘관 체력계를 분리했고, 돌진의 실제 위험 폭 및 화면 밖 목표 방향을 표시합니다. 경험석의 면과 전리품 광륜, 숏소드 궤적을 다듬었습니다. 성장 선택에는 장비 그림을, 일시정지에는 이번 원정의 획득·강화 기록을 추가했습니다.
