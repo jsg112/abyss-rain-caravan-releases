@@ -1,5 +1,15 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.42.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.42.0)
+
+열다섯 레인의 첫 상행을 새 일러스트로 열고, 장마다 전경과 단서를 다르게 그렸습니다. 전투 중 보급 상자를 부수면 화약·자석·회복약·은화 중 하나가 나옵니다. 화약은 지휘관에게 피해를 주지 않습니다. 야영지에서는 착용한 장비의 옵션을 교체하기 전에 출정 시 공격력과 공격 간격 변화를 확인할 수 있습니다.
+
+배포 APK의 게임 데이터로 첫 출정과 장비 교체를 정상 속도로 확인했습니다. 자동 터치 입력으로 진행한 별도 가속 원정에서는 5시간에 프로그램을 재시작해 10시간 3분 41초에 60개 상로를 무사망으로 완주했습니다. Android 보상형 광고는 테스트 모드입니다.
+
+[첫 장면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.42.0/intro.png) · [첫 단서](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.42.0/clue.png) · [전리품 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.42.0/haul.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.42.0/playthrough.txt)
+
+## 이전 버전 0.41.0
+
 [Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.41.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.41.0)
 
 첫 화면에서 바퀴 밑을 살피면 전투로 이어집니다. 처음 발견한 굴레 곁에서 속공 숏소드를 회수하고, 귀환 뒤에는 이번 전리품만 펼쳐 교체 전후 옵션을 비교할 수 있습니다. 상행 지도에서 노릴 장비 계열을 확인할 수 있고 수첩에는 지나온 대화와 물건이 남습니다.
