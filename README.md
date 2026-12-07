@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.1/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.64.1)
+
+상로에 반복 배치되던 성문을 이끼 낀 자연석으로 교체하고 바위 밑면에 맞춰 충돌 범위를 줄였습니다.
+
+[전투 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.1/battle.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.1/playtest.txt)
+
+## 이전 버전 0.64.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.64.0)
 
 훈련소와 보급소를 직접 누르는 훈련장과 상점으로 교체했습니다. 단기 출정, 특화, 상로 지도, 시작 무기, 감정대, 전투 일시정지와 설정 화면을 개편했습니다.
