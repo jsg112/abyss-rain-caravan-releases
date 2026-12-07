@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.55.0)
+
+야영지, 배낭, 대장간, 감정대와 상점의 화면을 새로 구성했습니다. 착용 슬롯을 누르면 장비를 살펴볼 수 있고, 상점에서 보급품·배속·이용권을 따로 볼 수 있습니다.
+
+[야영지 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/camp.png) · [배낭](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/inventory.png) · [상점](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/shop.png) · [대장간](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/smith.png) · [감정대](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/haul.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/playtest.txt)
+
+## 이전 버전 0.54.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.54.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.54.0)
 
 일반 고블린이 공격 직전에 걸음을 멈추고 몸을 낮춥니다. 척후는 짧게, 방패병은 깊게 자세를 잡고, 투석병은 손에 돌을 모은 뒤 발사합니다.
