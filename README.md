@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.72.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.72.0.html)
+
+오른손에 숏소드가 두 자루로 보이던 중복 표시를 수정했습니다. 첫 장의 상로에는 차가운 그늘과 끊긴 수레바퀴 자국을 넣었습니다. 발밑의 체력 막대를 걷어내고 상단에 체력과 경험치를 따로 표시합니다.
+
+[같은 자리에서 찍은 전후 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.72.0/comparison.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.72.0/playtest.txt)
+
+## 이전 버전 0.71.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.71.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.71.0.html)
 
 레인이 찾은 흔적이 무엇인지 전투 중에도 읽을 수 있도록 실물과 자막을 함께 띄웁니다. 열두 상로에서 첫 포위 공세가 시작되고 풀릴 때 상단 사람들이 서로 말을 주고받습니다. 전투는 계속되고, 말하는 사람의 얼굴과 이름이 함께 표시됩니다.
