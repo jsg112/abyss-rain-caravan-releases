@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.57.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.57.0)
+
+비 오는 야영지의 천막과 모루를 눌러 보급소와 장비 정비를 엽니다. 상행길에서 의뢰를 읽거나 오른쪽 아래 출정 버튼으로 바로 전투를 시작할 수 있습니다.
+
+[실제 야영지 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.57.0/camp.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.57.0/playtest.txt)
+
+## 이전 버전 0.56.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.56.0)
 
 야영지에서 레인의 출정 장면과 이번 의뢰를 보고, 한 번의 터치로 배낭·상점·특화를 열 수 있습니다. 배낭은 장비 사진 아래에 이름과 등급을 표시하고 보급소는 잔액과 가격을 분리해 보여 줍니다.
