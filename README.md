@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.74.0.html)
+
+공식 설정 시트에서 발췌한 레인, 칼, 마부, 카시안의 원화를 첫 출정과 등록 회상에 반영했습니다. 전투 대사의 레인 초상은 상행 시점에 맞춰 15세, 17세, 19세 시트를 사용합니다.
+
+[레인](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/rain.png) · [카시안](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/kasian.png) · [마차](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/opening.png) · [칼](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/duel.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.74.0/playtest.txt)
+
+## 이전 버전 0.73.0
+
 [Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.73.0.html)
 
 첫 출정은 묘역, 수레, 잘린 굴레의 선화로 이어집니다. 용병 등록소의 대련은 읽을 수 있는 이야기로 바뀌었습니다. 체력은 상단에 굵게, 경험치는 하단에 표시합니다.
