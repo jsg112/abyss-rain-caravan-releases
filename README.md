@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.68.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.68.0)
+
+60개 상로마다 다른 물건과 출정 사유가 생겼습니다. 전장에서 흔적을 살피면 레인이 알아낸 사실이 뜨고, 귀환 뒤 같은 물건을 수첩에서 다시 볼 수 있습니다.
+
+[상로 기록 실제 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.68.0/trail.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.68.0/playtest.txt)
+
+## 이전 버전 0.67.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.67.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.67.0)
 
 첫 만남, 칼이 나눈 빵, 흑랑과 작별까지 상행의 중요한 사건을 직접 넘겨 보는 장면으로 담았습니다. 이미 본 장면은 용병 수첩에서 다시 볼 수 있습니다.
