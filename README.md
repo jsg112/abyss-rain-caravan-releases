@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.59.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.59.0)
+
+앱을 처음 열거나 저장된 전투가 있을 때에도 비 오는 야영지가 첫 화면으로 열립니다. 오른쪽 아래에는 출정만 표시합니다. 전투 기록이 있으면 출정 한 번으로 일시정지 화면을 거치지 않고 전투에 들어갑니다.
+
+[4분 54초 저장 상태로 실행한 첫 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.59.0/title.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.59.0/playtest.txt)
+
+## 이전 버전 0.58.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.58.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.58.0)
 
 앱을 처음 열거나 저장된 전투가 있을 때에도 비 오는 야영지가 첫 화면으로 열립니다. 오른쪽 아래에서 새 원정을 시작하거나 저장한 전투를 이어갈 수 있습니다.
