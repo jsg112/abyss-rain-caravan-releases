@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.56.0)
+
+야영지에서 레인의 출정 장면과 이번 의뢰를 보고, 한 번의 터치로 배낭·상점·특화를 열 수 있습니다. 배낭은 장비 사진 아래에 이름과 등급을 표시하고 보급소는 잔액과 가격을 분리해 보여 줍니다.
+
+[같은 야영지 변경 전후](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/comparison.jpg) · [배낭](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/inventory.png) · [보급소](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/shop.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.56.0/playtest.txt)
+
+## 이전 버전 0.55.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.55.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.55.0)
 
 야영지, 배낭, 대장간, 감정대와 상점의 화면을 새로 구성했습니다. 착용 슬롯을 누르면 장비를 살펴볼 수 있고, 상점에서 보급품·배속·이용권을 따로 볼 수 있습니다.
