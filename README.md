@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.54.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.54.0)
+
+일반 고블린이 공격 직전에 걸음을 멈추고 몸을 낮춥니다. 척후는 짧게, 방패병은 깊게 자세를 잡고, 투석병은 손에 돌을 모은 뒤 발사합니다.
+
+[접근·공격 준비·타격 자세 비교](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.54.0/poses.jpg) · [전투 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.54.0/combat.mp4) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.54.0/playtest.txt)
+
+## 이전 버전 0.53.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.53.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.53.0)
 
 레인의 원본 모델로 숏소드 베기를 여덟 방향으로 제작했습니다. 상로의 숲길, 여울과 성문에 서로 다른 배경을 적용했고 야전 성장에서는 장비 그림과 다음 단계 효과를 함께 볼 수 있습니다.
