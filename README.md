@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.67.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.67.0)
+
+첫 만남, 칼이 나눈 빵, 흑랑과 작별까지 상행의 중요한 사건을 직접 넘겨 보는 장면으로 담았습니다. 이미 본 장면은 용병 수첩에서 다시 볼 수 있습니다.
+
+[첫 만남 실제 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.67.0/memory.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.67.0/playtest.txt)
+
+## 이전 버전 0.66.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.66.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.66.0)
 
 첫 만남부터 네 해의 경과를 상로에 표시하고 전장 재질과 길의 굴곡, 피격 반응을 바꿨습니다. 외전 중간 연령 배분은 제작용입니다.
