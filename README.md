@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.70.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.70.0.html)
+
+옛 묘역에서 시작해 레인의 열다섯 첫 상행으로 넘어갑니다. 열여섯부터 열아홉까지 첫 만남 이후의 세월이 새 장면으로 이어집니다. 현장의 19개 지점에서 말을 달래는 마부와 나룻줄을 당기는 뱃사공 등 길 위의 사람들이 움직입니다.
+
+[첫 출정 플레이 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.70.0/first-road.mp4) · [열아홉 레인 실제 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.70.0/rain-19.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.70.0/playtest.txt)
+
+## 이전 버전 0.69.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.69.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.69.0)
 
 첫 습격 후 며칠 전 등록소로 돌아갑니다. 시험용 목검을 들고 칼과 대련한 뒤 현재로 돌아와 카시안과 이름을 나눕니다. 안내인과 네 대의 마차, 숲 교역장의 나무 백 그루 사건도 원고에 맞춰 보강했습니다.
