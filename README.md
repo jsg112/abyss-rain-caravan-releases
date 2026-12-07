@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.73.0.html)
+
+첫 출정은 묘역, 수레, 잘린 굴레의 선화로 이어집니다. 용병 등록소의 대련은 읽을 수 있는 이야기로 바뀌었습니다. 체력은 상단에 굵게, 경험치는 하단에 표시합니다.
+
+[프롤로그 삽화](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/opening.png) · [등록소 대련](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/duel.png) · [실제 전투 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/field.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.73.0/playtest.txt)
+
+## 이전 버전 0.72.0
+
 [Android ARM64 APK](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.72.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.72.0.html)
 
 오른손에 숏소드가 두 자루로 보이던 중복 표시를 수정했습니다. 첫 장의 상로에는 차가운 그늘과 끊긴 수레바퀴 자국을 넣었습니다. 발밑의 체력 막대를 걷어내고 상단에 체력과 경험치를 따로 표시합니다.
