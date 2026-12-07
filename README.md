@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.61.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.61.0)
+
+레인의 달리기를 방향당 16프레임으로 늘리고 바닥과 카메라 기준을 정렬했습니다. 숏소드의 금빛 잔상과 손 주변에 길게 늘어지던 캐릭터 가장자리를 정리했습니다.
+
+[전투 재생 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.61.0/Rain-motion.mp4) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.61.0/playtest.txt)
+
+## 이전 버전 0.60.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.60.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.60.0)
 
 테스트 앱 첫 화면에 **처음부터 새로 하기**를 추가했습니다. 확인하면 상로, 장비, 은화, 특화, 튜토리얼 기록을 지우고 인트로로 이동합니다.
