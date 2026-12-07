@@ -1,5 +1,18 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.71.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.71.0.html)
+
+레인이 찾은 흔적이 무엇인지 전투 중에도 읽을 수 있도록 실물과 자막을 함께 띄웁니다. 열두 상로에서 첫 포위 공세가 시작되고 풀릴 때 상단 사람들이 서로 말을 주고받습니다. 전투는 계속되고, 말하는 사람의 얼굴과 이름이 함께 표시됩니다.
+
+[첫 출정 플레이 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.71.0/first-road.mp4) · [전투 대사 실제 화면](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.71.0/field-talk.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.71.0/playtest.txt)
+
+- 레인과 카시안이 15세에 만나 네 해 뒤 헤어진다는 원고를 따라, 외전에서는 첫 만남 이후의 경과 연수로 장면 사이의 시간을 표시합니다.
+- 첫 세 상로는 배속 없이 터치 입력으로 플레이했습니다. 60개 상로 전체는 시간을 가속해 검증했습니다.
+- 36번째 상로에서 같은 조작과 출발 조건으로 비교했을 때 기본 장비는 3분 52초에 패배했고, 완주 세이브의 장비는 13분 13초에 돌파했습니다.
+- 아이폰 크기의 WebKit에서 온라인 버전의 야영지, 묘역, 습격, 전투, 일시정지 화면을 확인했습니다. 실물 기기의 성능은 별도입니다.
+
+## 이전 버전 0.70.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.70.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/v0.70.0.html)
 
 옛 묘역에서 시작해 레인의 열다섯 첫 상행으로 넘어갑니다. 열여섯부터 열아홉까지 첫 만남 이후의 세월이 새 장면으로 이어집니다. 현장의 19개 지점에서 말을 달래는 마부와 나룻줄을 당기는 뱃사공 등 길 위의 사람들이 움직입니다.
