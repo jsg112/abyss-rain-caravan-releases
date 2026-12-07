@@ -1,5 +1,15 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.60.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.60.0)
+
+테스트 앱 첫 화면에 **처음부터 새로 하기**를 추가했습니다. 확인하면 상로, 장비, 은화, 특화, 튜토리얼 기록을 지우고 인트로로 이동합니다.
+
+중단한 전투의 이어하기 기능을 제거했습니다. 재실행하거나 야영지로 나가면 해당 구간의 전투 시간, 레벨업 선택과 전장 상태를 초기화합니다. 이미 획득한 장비, 은화, 특화와 돌파 기록은 유지합니다. 기존 버전의 전투 저장에도 적용됩니다.
+
+[검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.60.0/playtest.txt)
+
+## 이전 버전 0.59.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.59.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.59.0)
 
 앱을 처음 열거나 저장된 전투가 있을 때에도 비 오는 야영지가 첫 화면으로 열립니다. 오른쪽 아래에는 출정만 표시합니다. 전투 기록이 있으면 출정 한 번으로 일시정지 화면을 거치지 않고 전투에 들어갑니다.
