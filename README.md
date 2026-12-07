@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.65.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.65.0)
+
+이동 입력을 매 물리 프레임에 반영하고, 실제 이동 거리에 맞춰 보폭을 조절했습니다. 레인의 원본 모델로 8방향 숏소드 공격을 새로 렌더링했습니다.
+
+[전투 영상](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.65.0/combat.mp4) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.65.0/playtest.txt)
+
+## 이전 버전 0.64.1
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.1/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.64.1)
 
 상로에 반복 배치되던 성문을 이끼 낀 자연석으로 교체하고 바위 밑면에 맞춰 충돌 범위를 줄였습니다.
