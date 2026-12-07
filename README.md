@@ -1,5 +1,13 @@
 # 심연 외전 · 레인의 상행
 
+[Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.64.0)
+
+훈련소와 보급소를 직접 누르는 훈련장과 상점으로 교체했습니다. 단기 출정, 특화, 상로 지도, 시작 무기, 감정대, 전투 일시정지와 설정 화면을 개편했습니다.
+
+[훈련장](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.0/training.png) · [보급소](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.0/supplies.png) · [검증 기록](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.64.0/playtest.txt)
+
+## 이전 버전 0.63.0
+
 [Android ARM64 APK 다운로드](https://github.com/jsg112/abyss-rain-caravan-releases/releases/download/v0.63.0/Abyss-Rain-arm64.apk) · [iPhone Safari](https://jsg112.github.io/abyss-rain-caravan-releases/?v=0.63.0)
 
 수첩은 책상 위 사물을 누르고, 대장간은 장비를 가죽 고리로 끌어 착용합니다. 모루를 누르면 강화합니다. 고블린과 장 지휘관의 8방향 모션, 손에 쥔 숏소드, 입체 지형의 충돌·가림과 대장간 상세 화면을 수정했습니다.
